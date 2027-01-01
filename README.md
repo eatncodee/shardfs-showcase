@@ -2,7 +2,7 @@
 
 # ShardFS
 
-**File storage that keeps working when a machine fails.** ShardFS keeps copies of every file on several machines. If one stops, people can keep downloading while the missing copies are rebuilt.
+**File storage that keeps working when a storage machine fails.** ShardFS keeps copies of every file on several machines. If a storage machine stops, people can keep downloading while the missing copies are rebuilt.
 
 ![The ShardFS dashboard as one of five machines fails, its copies are restored and it returns](images/recovery.gif)
 
@@ -14,7 +14,7 @@ Disks die and machines drop off the network. Good storage makes that a non-event
 
 ## What it does
 
-- **Repairs itself.** When a machine stops responding, lost copies are made again automatically.
+- **Repairs itself.** When a storage machine stops responding, lost copies are made again automatically.
 - **Never shows a half-finished file.** If two people replace a file at once, readers get one complete version.
 - **Protects your local copy.** A failed download leaves the old file untouched.
 - **Checks every download** against the original, and spots damaged data.
